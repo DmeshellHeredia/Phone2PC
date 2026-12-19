@@ -49,7 +49,7 @@ Más información y plan para contrastar las fuentes: [docs/compatibilidad-onepl
 5. Si funciona, seguir [03-escritorio-x11.md](03-escritorio-x11.md).
 6. Documentar evidencias en [primera-prueba.md](primera-prueba.md); el [plan de pruebas](docs/plan-pruebas.md) separa lo validado de lo pendiente.
 
-**Advertencia:** estos enlaces se refieren a `main`; los cambios de esta investigación se publicarán cuando se apruebe y fusione su Pull Request.
+**Estado:** la investigación inicial está integrada en `main` mediante el PR #1. La primera prueba física no destructiva sigue pendiente de documentación; HDMI no está validado.
 
 ## Criterios de éxito de la fase A
 
